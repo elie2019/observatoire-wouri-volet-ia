@@ -1,0 +1,1 @@
+{"reference": "CERTFR-2026-AVI-1621", "champ": "cves", "detail": "manquants=[] en_trop=['cve-2026-43600']", "extrait": ["CVE-2026-43600", "CVE-2026-46300"], "attendu": ["CVE-2026-46300"]}
